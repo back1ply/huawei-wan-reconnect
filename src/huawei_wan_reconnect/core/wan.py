@@ -92,7 +92,7 @@ def _pick_active(conns):
         return active[0]
     if not active:
         raise SelectionError(
-            "no connected internet WAN found; run 'wan-reconnect status' and pass --wan NAME"
+            "no connected internet WAN found; run 'huawei-wan-reconnect status' and pass --wan NAME"
         )
     raise SelectionError(f"several connected WANs ({_names(active)}); choose one with --wan NAME")
 

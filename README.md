@@ -25,7 +25,7 @@ pipx install git+https://github.com/back1ply/huawei-wan-reconnect
 pip install .
 ```
 
-This installs the `wan-reconnect` command.
+This installs the `huawei-wan-reconnect` command.
 
 ## Use
 
@@ -35,21 +35,21 @@ web page password (the `admin` user).
 ```bash
 export ROUTER_PASS='your-router-password'   # PowerShell: $env:ROUTER_PASS='...'
 
-wan-reconnect check                # is the quota redirect active?
-wan-reconnect status               # list connections; * marks the active one
-wan-reconnect reconnect --dry-run  # show which connection it would reconnect
-wan-reconnect reconnect            # do it (asks first; --yes skips the question)
+huawei-wan-reconnect check                # is the quota redirect active?
+huawei-wan-reconnect status               # list connections; * marks the active one
+huawei-wan-reconnect reconnect --dry-run  # show which connection it would reconnect
+huawei-wan-reconnect reconnect            # do it (asks first; --yes skips the question)
 ```
 
 Example:
 
 ```
-$ wan-reconnect status
+$ huawei-wan-reconnect status
   NAME                     TYPE   ENABLED  STATUS        IPV4          UPTIME
   1_TR069_INTERNET_R_VID_  PPPoE  no       Disconnected  -             0h00m
 * 7_TR069_INTERNET_R_VID_  PPPoE  yes      Connected     203.0.113.5   44h21m
 
-$ wan-reconnect reconnect --yes
+$ huawei-wan-reconnect reconnect --yes
 disabling 7_TR069_INTERNET_R_VID_ ...
 enabling 7_TR069_INTERNET_R_VID_ ...
 reconnected 7_TR069_INTERNET_R_VID_: 203.0.113.5 -> 198.51.100.20
@@ -134,7 +134,7 @@ uv run ruff check .
 
 ```bash
 export ROUTER_PASS='باسورد الراوتر'
-wan-reconnect reconnect
+huawei-wan-reconnect reconnect
 ```
 
 ## License

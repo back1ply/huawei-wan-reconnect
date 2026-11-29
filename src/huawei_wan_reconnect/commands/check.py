@@ -9,10 +9,10 @@ EXIT_REDIRECTED = 3
 
 def build_parser():
     parser = argparse.ArgumentParser(
-        prog="wan-reconnect check",
+        prog="huawei-wan-reconnect check",
         description="Probe plain-HTTP sites and report whether the ISP quota redirect is active. "
         f"Exit 0 = clear, {EXIT_REDIRECTED} = redirected, 1 = no network.",
-        epilog="Example: wan-reconnect check --json",
+        epilog="Example: huawei-wan-reconnect check --json",
     )
     parser.add_argument("--json", action="store_true", help="print one JSON document")
     return parser

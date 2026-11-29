@@ -14,10 +14,10 @@ COMMANDS = {
 
 def build_parser():
     parser = argparse.ArgumentParser(
-        prog="wan-reconnect",
+        prog="huawei-wan-reconnect",
         description="Find the active internet connection on a Huawei DN8245V router and "
         "reconnect it, e.g. to clear a stuck WE/TE Data quota redirect.",
-        epilog="Run 'wan-reconnect COMMAND --help' for command options.",
+        epilog="Run 'huawei-wan-reconnect COMMAND --help' for command options.",
     )
     parser.add_argument(
         "--version", action="version", version=importlib.metadata.version("huawei-wan-reconnect")

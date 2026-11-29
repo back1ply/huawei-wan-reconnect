@@ -8,9 +8,9 @@ from huawei_wan_reconnect.core.router import RouterError
 
 def build_parser():
     parser = argparse.ArgumentParser(
-        prog="wan-reconnect status",
+        prog="huawei-wan-reconnect status",
         description="List the router's WAN connections and mark the active one.",
-        epilog="Example: ROUTER_PASS=... wan-reconnect status --json",
+        epilog="Example: ROUTER_PASS=... huawei-wan-reconnect status --json",
     )
     add_router_args(parser)
     parser.add_argument("--json", action="store_true", help="print one JSON document")

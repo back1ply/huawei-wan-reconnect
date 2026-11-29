@@ -10,10 +10,10 @@ from huawei_wan_reconnect.core.wan import SelectionError, pick
 
 def build_parser():
     parser = argparse.ArgumentParser(
-        prog="wan-reconnect reconnect",
+        prog="huawei-wan-reconnect reconnect",
         description="Disable and re-enable the active WAN connection so the router dials a "
         "fresh session. Internet drops for roughly 20-30 seconds; Wi-Fi stays up.",
-        epilog="Example: ROUTER_PASS=... wan-reconnect reconnect --yes",
+        epilog="Example: ROUTER_PASS=... huawei-wan-reconnect reconnect --yes",
     )
     add_router_args(parser)
     parser.add_argument(

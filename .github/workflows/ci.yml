@@ -24,5 +24,5 @@ jobs:
           # pwd -W gives a Windows path under Git Bash; plain pwd elsewhere
           WHEEL="$(pwd -W 2>/dev/null || pwd)/$(ls *.whl)"
           cd "$RUNNER_TEMP"
-          uvx --from "$WHEEL" wan-reconnect --help
-          uvx --from "$WHEEL" wan-reconnect --version
+          uvx --from "$WHEEL" huawei-wan-reconnect --help
+          uvx --from "$WHEEL" huawei-wan-reconnect --version
